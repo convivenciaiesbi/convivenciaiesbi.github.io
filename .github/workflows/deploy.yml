@@ -23,24 +23,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build Vite App
-        run: npm run build
-
-      - name: Copy index.html to 404.html (Soporte SPA en GitHub Pages)
-        run: cp dist/index.html dist/404.html
-
+      # Desde el 28/11/2026 la app de convivencia está en la intranet (https://intranetiesbi.github.io).
+      # Esta dirección publica solo la página de aviso, que lleva allí. El código de la app sigue en el
+      # repositorio: para volver a publicarla, revertir este cambio (git revert) y subirlo a main.
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './dist'
+          path: './aviso-intranet'
 
   deploy:
     environment:
