@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Convivencia ahora está en la intranet</title>
 <!-- Desde el 28/11/2026 convivenciaiesbi.github.io publica solo esta página. El código de la app sigue en este repositorio. -->
-<meta http-equiv="refresh" content="5; url=https://intranetiesbi.github.io/#/convivencia">
+<meta http-equiv="refresh" content="10; url=https://intranetiesbi.github.io/#/convivencia">
 <style>
   :root { color-scheme: light; }
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f8fafc; color: #0f172a;
@@ -26,10 +26,10 @@
     <p>La app de convivencia forma parte de la nueva intranet del IES Blas Infante. Se entra con el mismo correo y la misma contraseña.</p>
     <p>Nueva dirección:<br><span class="dir">intranetiesbi.github.io</span></p>
     <a class="boton" href="https://intranetiesbi.github.io/#/convivencia">Ir a la intranet</a>
-    <p class="peq">Le llevamos automáticamente en <span id="s">5</span> segundos. Guarde la nueva dirección en su móvil.</p>
+    <p class="peq">Le llevamos automáticamente en <span id="s">10</span> segundos. Guarde la nueva dirección en su móvil.</p>
   </main>
   <script>
-    var n = 5, s = document.getElementById('s');
+    var n = 10, s = document.getElementById('s');
     var t = setInterval(function () { n--; if (n >= 0) s.textContent = n; if (n <= 0) { clearInterval(t); location.replace('https://intranetiesbi.github.io/#/convivencia'); } }, 1000);
   </script>
 </body>
